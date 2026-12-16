@@ -1,4 +1,4 @@
-# Employee Management System (2025)
+# Employee Management System
 
 A comprehensive RESTful API for managing employees, built with Spring Boot, Spring Data JPA, MySQL, and Spring Security. This system follows best practices for enterprise-level application development with a clean layered architecture.
 
@@ -330,7 +330,7 @@ This project is open source and available for educational purposes.
 
 ## 👨‍💻 Author
 
-Employee Management System - 2025
+Employee Management System
 
 ## 📞 Support
 
